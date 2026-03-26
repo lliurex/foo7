@@ -1,0 +1,4 @@
+# List of files to install and their destination paths.
+# Format: source  destination
+# Example:
+# usr/bin/foo7  usr/bin
