@@ -1,0 +1,15 @@
+Source: foo7
+Section: utils
+Priority: optional
+Maintainer: Maintainer Name <maintainer@example.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/org/foo7
+
+Package: foo7
+Architecture: all
+Depends: ${misc:Depends}
+Description: Short description of foo7
+ Longer description of foo7.
+ .
+ Add more details here.
